@@ -30,9 +30,7 @@ Built with [Astro](https://astro.build): fast static pages, no database, low-cos
 
 ## How publishing works
 
-On every push to `main`, GitHub Actions (`.github/workflows/deploy.yml`) runs `npm run build` and publishes `dist/` to the `deploy` branch. Hostinger auto-deploys the `deploy` branch to rushfox.co.za. Never edit the `deploy` branch by hand.
-
-A post dated in the future is left out until the site is rebuilt on or after that date; `draft: true` keeps a post out regardless.
+`.github/workflows/build-and-publish.yml` builds the site on every push to `main` and daily at 05:00, and publishes `dist/` to the `deploy` branch. Hostinger auto-deploys the `deploy` branch to rushfox.co.za (connected 2 Dec 2026). The daily build makes dated posts go live on their date. Never edit the `deploy` branch by hand.
 
 **Scheduling:** give a post a future `date` (with `draft: false`). The site rebuilds every morning at 05:00 SAST
 and publishes any post whose date has arrived. You can load a month of posts in advance.
