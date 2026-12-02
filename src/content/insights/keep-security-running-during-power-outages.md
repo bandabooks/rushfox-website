@@ -4,6 +4,7 @@ description: "Cameras, alarms, electric fences and gate motors all need power. A
 date: 2026-11-28
 category: "Security Tips"
 readingMinutes: 4
+draft: true
 ---
 
 Power outages create the exact conditions criminals look for: dark premises, gates that cannot close and alarms that may not report. Your security plan should assume the power will go off.
